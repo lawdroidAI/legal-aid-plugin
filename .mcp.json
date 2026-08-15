@@ -19,6 +19,15 @@
       "title": "CourtListener",
       "description": "Free Law Project's legal research platform — U.S. court opinions, PACER dockets, judge profiles, citation verification."
     },
+    "Vaquill AI": {
+      "type": "http",
+      "url": "https://mcp.vaquill.ai/s/_",
+      "headers": {
+        "Authorization": "Bearer ${VAQUILL_API_KEY}"
+      },
+      "title": "Vaquill AI",
+      "description": "US statutes and regulations. US Code, CFR, all 50 state codes plus DC and PR, federal and state constitutions, court rules, Federal Register, executive orders, agency guidance. Section-level citations resolve to official government sources. Free for civil legal aid at vaquill.ai/legal-aid."
+    },
     "Courtroom5": {
       "type": "http",
       "url": "https://mcp.courtroom5.com",
