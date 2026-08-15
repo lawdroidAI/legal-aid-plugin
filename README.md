@@ -123,7 +123,7 @@ The plugin is designed to operate the way an experienced legal aid managing atto
 
 **Connect a research tool first — the citation guardrails depend on it.** Without one, every cite is tagged `[verify]` and the reviewer note above each deliverable records that sources weren't verified.
 
-The legal research connectors in this plugin aren't just data sources — they're the difference between a verified citation and one you have to check. **CourtListener** (Free Law Project) and **Descrybe** handle primary law verification. **Courtroom5** provides jurisdiction-aware procedural guidance for pro se referrals.
+The legal research connectors in this plugin aren't just data sources — they're the difference between a verified citation and one you have to check. **CourtListener** (Free Law Project) and **Descrybe** handle case law verification. **Vaquill AI** handles statutes and regulations: the US Code, CFR, all 52 state and territory codes, federal and state constitutions, and court rules. It lets `/research-start` resolve a statutory cite to official text instead of tagging it `[VERIFY]`, and it needs an API key set as `VAQUILL_API_KEY`. It is free for civil legal aid at [vaquill.ai/legal-aid](https://www.vaquill.ai/legal-aid). **Courtroom5** provides jurisdiction-aware procedural guidance for pro se referrals.
 
 Provider-specific public-facing intake integrations — including LawDroid's Legal Information Assistant (LIA) and Voice Intake Assistant (VIA), which feed upstream caller conversations into the plugin's eligibility-screening and client-intake skills via MCP — are **not bundled** with this community plugin. They are available as part of LawDroid's custom-build engagement — see *Custom builds* below.
 
@@ -204,7 +204,7 @@ The plugin lives in this repository and installs as a Claude plugin. From a work
    /legal-aid:onboard
    ```
 
-The plugin works without any connectors using local file access. Connecting CourtListener, Descrybe, Courtroom5, Slack, and Google Drive improves output quality but is not required.
+The plugin works without any connectors using local file access. Connecting CourtListener, Descrybe, Vaquill AI, Courtroom5, Slack, and Google Drive improves output quality but is not required.
 
 ## Documentation
 
